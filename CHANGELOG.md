@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## 2026.12.26.2 — Consumo de conexão reduzido
+
+[Release e download](https://github.com/FernandoHenr1/PanicFeatures/releases/tag/v2026.12.26.2)
+
+- Reduz a frequência de mensagens de presença em repouso entre duas instalações atualizadas.
+- Mantém o envio imediato de eventos relevantes e a renovação durante atividade.
+- Compatibilidade com instalações anteriores e contadores locais de mensagens na aba correspondente.
+- Para obter a redução completa, atualize e reabra o programa nos dois PCs.
+
+Validação: 274 testes direcionados e 1.319 testes de regressão aprovados. O ensaio de transporte com dados sintéticos e a verificação do pacote instalado passaram. A redução real depende da atividade e da rede.
+
 ## 2026.12.24.4 — Carregamento animado
 
 [Release e download](https://github.com/FernandoHenr1/PanicFeatures/releases/tag/v2026.12.24.4)
